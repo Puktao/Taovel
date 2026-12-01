@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>TAOVEL — Services &amp; Introductory Proposal</title>
+<style>
+@page{size:A4;margin:0}
+:root{--cream:#f6f0e8;--paper:#fbf7f0;--sand:#efe6d9;--olive:#5d5b36;--olive2:#464629;--ink:#242321;--muted:#66645e;--line:rgba(65,59,45,.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:Inter,'Segoe UI',Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;background:var(--paper);page-break-after:always}
+.page:last-child{page-break-after:auto}
+.pad{padding:20mm 18mm 0}
+.eyebrow{font-size:7.5pt;letter-spacing:.22em;text-transform:uppercase;font-weight:650;color:var(--ink);display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:22px;height:1px;background:var(--olive)}
+h1{font-weight:400;letter-spacing:-.05em;line-height:.98}
+h2{font-weight:400;font-size:25pt;letter-spacing:-.04em;line-height:1.1;margin:10px 0 10px}
+h3{font-size:11pt;font-weight:650;letter-spacing:-.015em}
+p{font-size:9.2pt;line-height:1.6;color:#45433d}
+.muted{color:var(--muted)}
+.brand{font-size:21pt;letter-spacing:.19em;line-height:1;display:inline-block;align-self:flex-start;padding-left:.19em}
+.brand small{display:block;font-size:5.6pt;letter-spacing:.24em;margin-top:5px;text-align:center}
+.foot{position:absolute;left:18mm;right:18mm;bottom:11mm;display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.12em;text-transform:uppercase;color:#8a867c;border-top:1px solid var(--line);padding-top:7px}
+/* cover */
+.cover{background:var(--paper)}.cover .rule{height:1px;background:var(--olive);width:28mm;margin:0 0 7mm}.cover .side{position:absolute;right:18mm;top:22mm;font-size:7pt;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);text-align:right;line-height:1.8}
+
+.cover .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(246,240,232,.97) 0%,rgba(246,240,232,.9) 46%,rgba(246,240,232,.15) 82%),linear-gradient(0deg,rgba(246,240,232,.9),rgba(246,240,232,0) 35%)}
+.cover .in{position:relative;height:100%;padding:22mm 18mm 18mm;display:flex;flex-direction:column}
+.cover h1{font-size:50pt;margin:58mm 0 9mm}
+.cover .lead{font-size:11.5pt;max-width:96mm;color:#3a3934;line-height:1.55}
+.cover .meta{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:6mm;max-width:120mm;border-top:1px solid var(--olive);padding-top:6mm}
+.cover .meta b{display:block;font-size:6.8pt;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:3px}
+.cover .meta span{font-size:9.5pt}
+.fill{display:inline-block;min-width:52mm;border-bottom:1px solid #9a968c;height:12px}
+/* about */
+.grid2{display:grid;grid-template-columns:58mm 1fr;gap:10mm;margin-top:8mm}
+.founder img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block}
+.founder .nm{border-top:1px solid var(--olive);margin-top:8px;padding-top:7px}
+.founder .nm b{font-size:10pt;display:block}.founder .nm span{font-size:7pt;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.founder .nm em{display:block;font-style:normal;font-size:8pt;color:var(--muted);margin-top:4px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin:7mm 0 0}
+.stat{border-top:1px solid var(--olive);padding-top:6px}
+.stat .n{font-size:28pt;color:var(--olive);letter-spacing:-.04em;line-height:1}
+.stat b{display:block;font-size:8.6pt;margin:5px 0 3px}.stat span{font-size:7.8pt;color:var(--muted);line-height:1.5;display:block}
+.band{margin:11mm 0 0;background:var(--sand);border-radius:12px;padding:8mm 9mm}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;margin-top:5mm}
+.step{border-top:1px solid var(--olive);padding-top:6px}
+.step b{font-size:9pt;display:block;margin-bottom:4px}.step span{font-size:8pt;color:var(--muted);line-height:1.55;display:block}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:4mm 8mm;margin-top:9mm}
+.why div{font-size:8.6pt;line-height:1.55;color:#45433d;padding-left:16px;position:relative}
+.why div:before{content:"✓";position:absolute;left:0;color:var(--olive);font-weight:700}
+.why b{color:var(--ink)}
+/* pricing */
+table{width:100%;border-collapse:collapse;margin-top:5mm}
+th{font-size:6.8pt;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;text-align:left;padding:0 0 6px;border-bottom:1px solid var(--olive)}
+th.r,td.r{text-align:right}
+td{vertical-align:top;padding:7px 0;border-bottom:1px solid var(--line);font-size:8.6pt;line-height:1.5}
+td .t{font-size:10pt;font-weight:650;display:block;margin-bottom:2px;letter-spacing:-.01em}
+td .d{color:var(--muted);display:block;padding-right:6mm}
+td .dur{font-size:7.4pt;color:var(--olive);letter-spacing:.06em;text-transform:uppercase;font-weight:600;display:block;margin-top:3px}
+.intro{font-size:12.5pt;font-weight:650;color:var(--ink);white-space:nowrap}
+.std{font-size:9pt;color:#8a867c;text-decoration:line-through;white-space:nowrap}
+.pill{display:inline-block;background:var(--olive);color:#f4ede2;font-size:6.6pt;letter-spacing:.16em;text-transform:uppercase;padding:4px 9px;border-radius:20px;font-weight:600}
+.note{margin-top:5mm;font-size:7.8pt;color:var(--muted);line-height:1.55}
+.offer{margin-top:6mm;display:grid;grid-template-columns:1fr 1.15fr;gap:7mm;align-items:stretch}
+.offer .box{background:var(--sand);border-radius:12px;padding:5mm 6mm}
+.offer .box h3{margin-bottom:4px}
+.offer img{width:100%;height:40mm;object-fit:cover;border-radius:12px;display:block}
+/* terms */
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:5mm 9mm;margin-top:7mm}
+.term{border-top:1px solid var(--olive);padding-top:6px}
+.term b{font-size:8.8pt;display:block;margin-bottom:3px}.term span{font-size:8pt;color:var(--muted);line-height:1.55;display:block}
+.cb{margin-top:9mm;display:flex;gap:7mm;align-items:center;background:var(--sand);border-radius:12px;padding:6mm 7mm}
+.cb img{width:34mm;flex:none}
+.cb p{font-size:7.9pt}
+.cta{position:absolute;left:0;right:0;bottom:0;height:72mm;background:linear-gradient(120deg,#46462a,#5d5b36);color:#f6f0e8;padding:13mm 18mm}
+.cta h2{color:#f6f0e8;font-size:22pt;margin:0 0 4mm}
+.cta p{color:#e4ddd0}
+.cta .row{display:flex;gap:12mm;margin-top:7mm;font-size:9.5pt}
+.cta .row b{display:block;font-size:6.6pt;letter-spacing:.18em;text-transform:uppercase;color:#cfc7b6;font-weight:600;margin-bottom:3px}
+.cta .foot{color:#cfc7b6;border-color:rgba(255,255,255,.18)}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:12mm;margin-top:8mm}
+.sign div{border-top:1px solid #9a968c;padding-top:5px;font-size:7.2pt;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="page cover">
+<div class="in">
+ <div class="brand">TAOVEL<small>HOSPITALITY ADVISORY</small></div>
+ <div class="side">Hotel consulting<br>across Europe</div>
+ <h1>Concept.<br>Operations.<br>Technology.</h1>
+ <div class="eyebrow">Services &amp; Introductory Proposal</div>
+ <p class="lead" style="margin-top:5mm">Senior, practical advice for independent and boutique hotels across Europe — connecting how a hotel looks and feels with how it runs every day.</p>
+ <div class="meta">
+  <div><b>Prepared for</b><span class="fill"></span></div>
+  <div><b>Date</b><span>November 2026</span></div>
+  <div><b>Prepared by</b><span>Tuncer A. Oguz, Founder</span></div>
+  <div><b>Contact</b><span>info@taoveladvisory.com<br>taoveladvisory.com</span></div>
+ </div>
+</div></section>
+
+<!-- 3 SERVICES & PRICING -->
+<section class="page"><div class="pad">
+ <div style="display:flex;justify-content:space-between;align-items:flex-end">
+  <div><div class="eyebrow">Services &amp; investment</div><h2>Clear packages. Fixed prices.</h2></div>
+  <span class="pill">Introductory rates</span>
+ </div>
+ <p class="muted">As TAOVEL welcomes its first partner hotels, selected projects are offered at introductory rates. Standard rates shown for reference. More about our approach and background at taoveladvisory.com.</p>
+ <table>
+  <thead><tr><th style="width:58%">Package</th><th class="r">Introductory</th><th class="r">Standard</th></tr></thead>
+  <tbody>
+   <tr><td><span class="t">Hotel Health Check</span><span class="d">Review of guest journey, online presence and reviews, daily operations and current systems. Written report with the 10 priority improvements and a 60-minute review call.</span><span class="dur">Approx. 2 weeks · Remote</span></td><td class="r"><span class="intro">€450</span></td><td class="r"><span class="std">€750</span></td></tr>
+   <tr><td><span class="t">Technology &amp; PMS Advisory</span><span class="d">Assessment of PMS, channel manager, booking engine and payments; recommendation, migration plan and team onboarding guide. Includes Cloudbeds introduction where suitable.</span><span class="dur">2–4 weeks · Remote</span></td><td class="r"><span class="intro">from €900</span></td><td class="r"><span class="std">from €1,500</span></td></tr>
+   <tr><td><span class="t">Operations Improvement Programme</span><span class="d">Front office, housekeeping and guest service processes: roles, routines, checklists and simple KPIs, developed together with your team.</span><span class="dur">4–6 weeks · Remote workshops</span></td><td class="r"><span class="intro">from €1,600</span></td><td class="r"><span class="std">from €2,600</span></td></tr>
+   <tr><td><span class="t">Concept &amp; Design Direction</span><span class="d">Positioning, guest profile, atmosphere, materials and colour direction, and key guest touchpoints — a concept book your architect, designer and team can work from.</span><span class="dur">4–8 weeks · Depends on scope</span></td><td class="r"><span class="intro">from €2,400</span></td><td class="r"><span class="std">from €3,900</span></td></tr>
+   <tr><td><span class="t">Monthly Advisory</span><span class="d">Ongoing support: monthly strategy call, priority list, review of results and on-demand questions by email. Minimum 3 months.</span><span class="dur">Monthly retainer</span></td><td class="r"><span class="intro">€450<span style="font-size:8pt;font-weight:500"> /month</span></span></td><td class="r"><span class="std">€750 /month</span></td></tr>
+   <tr><td><span class="t">Additional advisory day</span><span class="d">For work outside an agreed scope.</span></td><td class="r"><span class="intro">€350</span></td><td class="r"><span class="std">€550</span></td></tr>
+  </tbody>
+ </table>
+ <p class="note">All prices in EUR, excluding VAT where applicable. Introductory rates apply to projects confirmed by <b>31 March 2027</b>. Final price is confirmed in a written proposal after an introductory call.</p>
+ <div class="offer">
+  <div class="box" style="grid-column:1/-1"><h3>Free introductory call</h3><p>A 30-minute online conversation to understand your property and goals — no obligation. You then receive a short written proposal with scope, timeline and fixed price.</p></div>
+ </div>
+</div>
+<div class="foot"><span>TAOVEL Hospitality Advisory</span><span>02</span></div></section>
+
+<!-- 4 TERMS & NEXT STEPS -->
+<section class="page"><div class="pad">
+ <div class="eyebrow">Working together</div>
+ <h2>Terms &amp; next steps.</h2>
+ <div class="terms">
+  <div class="term"><b>Scope &amp; price</b><span>Each project starts with a written proposal: deliverables, timeline and a fixed price. Extra work is agreed in writing before it starts.</span></div>
+  <div class="term"><b>Payment</b><span>50% on confirmation, 50% on delivery. Monthly Advisory is invoiced at the start of each month. Payment due within 14 days.</span></div>
+  <div class="term"><b>Service provider &amp; invoicing</b><span>Services are provided by Tuncer A. Oguz, independent consultant, trading under the brand name TAOVEL Hospitality Advisory. Invoicing and payments are handled through Ruul (ruul.io), which issues the commercial invoice.</span></div>
+  <div class="term"><b>Delivery</b><span>Remote-first: online workshops, shared documents and access to your systems. On-site visits can be arranged separately; travel costs are agreed in advance.</span></div>
+  <div class="term"><b>Confidentiality</b><span>All information about your property, guests, team and figures is treated as strictly confidential and used only for your project.</span></div>
+  <div class="term"><b>Validity</b><span>This document is valid for 30 days from the date above. Introductory rates apply to projects confirmed by 31 March 2027.</span></div>
+ </div>
+ <div class="cb"><img src="cloudbeds-logo.svg" alt="Cloudbeds"><p>TAOVEL is a <b>Cloudbeds Ambassador</b> and may receive a commission when a hotel subscribes through its referral. Technology recommendations are always based on what fits your hotel. Cloudbeds features and pricing are as published by Cloudbeds.</p></div>
+ <div class="sign"><div>Accepted by (hotel) · name, signature &amp; date</div><div>Tuncer A. Oguz · trading as TAOVEL</div></div>
+</div>
+<div class="cta">
+ <h2>Let’s build a stronger hospitality business together.</h2>
+ <p>Book your free introductory call — reply to this proposal or get in touch directly.</p>
+ <div class="row">
+  <div><b>Email</b>info@taoveladvisory.com</div>
+  <div><b>Phone</b>+90 (533) 341-3487<br>+30 (697) 410-2247</div>
+  <div><b>Website</b>taoveladvisory.com</div>
+ </div>
+ <div class="foot"><span>TAOVEL Hospitality Advisory</span><span>03</span></div>
+</div></section>
+</body></html>
