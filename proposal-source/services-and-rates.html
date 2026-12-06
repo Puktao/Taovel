@@ -78,6 +78,56 @@ td .dur{font-size:7.4pt;color:var(--olive);letter-spacing:.06em;text-transform:u
 .cta .foot{color:#cfc7b6;border-color:rgba(255,255,255,.18)}
 .sign{display:grid;grid-template-columns:1fr 1fr;gap:12mm;margin-top:8mm}
 .sign div{border-top:1px solid #9a968c;padding-top:5px;font-size:7.2pt;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* rev 2026-12: page 2 */
+.p2{padding-top:15mm}
+.p2 h2{font-size:22pt;margin:8px 0 0}
+.feat{display:grid;grid-template-columns:1fr 38mm;gap:6mm;background:var(--sand);border-radius:12px;padding:5mm 6mm;margin-top:5mm;border:1px solid rgba(93,91,54,.28)}
+.feat .tag{display:inline-block;font-size:6.4pt;letter-spacing:.16em;text-transform:uppercase;font-weight:650;color:var(--olive);margin-bottom:3px}
+.feat .t{display:block;font-size:11.5pt;font-weight:650;letter-spacing:-.01em;margin-bottom:2px}
+.feat .d,td .d{display:block;font-size:8pt;line-height:1.5;color:#45433d}
+.feat .dur,td .dur{display:block;font-size:6.9pt;color:var(--olive);letter-spacing:.05em;text-transform:uppercase;font-weight:600;margin-top:3px;line-height:1.45}
+.feat-r{display:flex;flex-direction:column;justify-content:center;gap:4mm;border-left:1px solid rgba(93,91,54,.3);padding-left:5mm}
+.feat-r .pr b{display:block;font-size:6.4pt;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:1px}
+.feat-r .intro{font-size:17pt}
+.inc{list-style:none;padding:0;margin:3px 0 0}
+.inc li{position:relative;padding-left:9px;font-size:7.6pt;line-height:1.45;color:#3e3c37}
+.inc li:before{content:"";position:absolute;left:0;top:.62em;width:4px;height:1px;background:var(--olive)}
+.inc.cols2{display:grid;grid-template-columns:1fr 1fr;column-gap:5mm}
+.p2 table{margin-top:4mm}
+.p2 td{padding:5px 0;font-size:8pt}
+.p2 td .t{font-size:9.4pt;margin-bottom:1px}
+.p2 td .d{padding-right:5mm}
+.p2 .inc{padding-right:5mm}
+.p2 th.ci,.p2 td.ci{background:rgba(93,91,54,.07);padding-left:3mm;padding-right:3mm}
+.p2 th.r:last-child,.p2 td.r:last-child{padding-left:4mm}
+.p2 .intro{font-size:11pt}
+.p2 .intro small{font-size:7.5pt;font-weight:500}
+.p2 .std{font-size:8.6pt}
+.clar{display:block;font-size:7pt;font-style:italic;color:var(--muted);margin-top:2px;padding-right:5mm}
+.p2 .note{margin-top:3.5mm;font-size:7.4pt}
+.p2 .offer{margin-top:3.5mm}
+.p2 .offer .box{padding:3.5mm 5mm}
+.p2 .offer .box p{font-size:8pt}
+
+.p2 td .inc{display:block;margin-top:2px}
+.p2 td .inc li{display:inline;padding-left:0;font-size:7.5pt}
+.p2 td .inc li:before{display:none}
+.p2 td .inc li+li:before{content:"·";display:inline;position:static;background:none;width:auto;height:auto;margin:0 5px;color:var(--olive)}
+.p2 td{padding:4.5px 0}
+.feat{padding:4mm 5.5mm;margin-top:4mm}
+.p2 h2{font-size:21pt}
+
+.p2{padding-top:12mm}
+.p2 td{padding:3.5px 0}
+.feat{padding:3.5mm 5mm;margin-top:3mm}
+.p2 table{margin-top:3mm}
+.p2 .note{margin-top:2.5mm}
+.p2 .offer{margin-top:2.5mm}
+.p2 .offer .box{padding:3mm 5mm}
+.p2 .offer .box h3{font-size:9.5pt;margin-bottom:2px}
+
+.brand small{letter-spacing:.075em!important;white-space:nowrap}
 </style></head><body>
 
 <!-- 1 COVER -->
@@ -89,33 +139,61 @@ td .dur{font-size:7.4pt;color:var(--olive);letter-spacing:.06em;text-transform:u
  <div class="eyebrow">Services &amp; Rates</div>
  <p class="lead" style="margin-top:5mm">Practical, creative advice for independent and boutique hotels across Europe — connecting how a hotel looks and feels with how it runs every day.</p>
  <div class="meta">
-  <div><b>Edition</b><span>November 2026</span></div>
+  <div><b>Edition</b><span>December 2026</span></div>
   <div><b>Founder</b><span>Tuncer A. Oguz</span></div>
   <div><b>Contact</b><span>info@taoveladvisory.com<br>taoveladvisory.com</span></div>
  </div>
 </div></section>
 
 <!-- 3 SERVICES & PRICING -->
-<section class="page"><div class="pad">
+<section class="page"><div class="pad p2">
  <div style="display:flex;justify-content:space-between;align-items:flex-end">
   <div><div class="eyebrow">Services &amp; investment</div><h2>Clear packages. Fixed prices.</h2></div>
   <span class="pill">Introductory rates</span>
  </div>
- <p class="muted">As TAOVEL welcomes its first partner hotels, selected projects are offered at introductory rates. Standard rates shown for reference. More about our approach and background at taoveladvisory.com.</p>
+
+ <div class="feat">
+  <div class="feat-l">
+   <span class="tag">Recommended starting point</span>
+   <span class="t">Hotel Health Check</span>
+   <span class="d">A practical review of your hotel's guest journey, online presence, reviews, daily operations and existing systems.</span>
+   <ul class="inc cols2"><li>Review of online presence and guest feedback</li><li>Assessment of key operational processes</li><li>Review of current technology and systems</li><li>Written report with 10 priority recommendations</li><li>60-minute review call</li></ul>
+   <span class="dur">Approx. 2 weeks · Remote · Up to 10 hours</span>
+  </div>
+  <div class="feat-r">
+   <div class="pr"><b>Introductory</b><span class="intro">€450</span></div>
+   <div class="pr"><b>Standard</b><span class="std">€750</span></div>
+  </div>
+ </div>
+
  <table>
-  <thead><tr><th style="width:58%">Package</th><th class="r">Introductory</th><th class="r">Standard</th></tr></thead>
+  <thead><tr><th style="width:64%">Package</th><th class="r ci">Introductory</th><th class="r">Standard</th></tr></thead>
   <tbody>
-   <tr><td><span class="t">Hotel Health Check</span><span class="d">Review of guest journey, online presence and reviews, daily operations and current systems. Written report with the 10 priority improvements and a 60-minute review call.</span><span class="dur">Approx. 2 weeks · Remote</span></td><td class="r"><span class="intro">€450</span></td><td class="r"><span class="std">€750</span></td></tr>
-   <tr><td><span class="t">Technology &amp; PMS Advisory</span><span class="d">Assessment of PMS, channel manager, booking engine and payments; recommendation, migration plan and team onboarding guide. Includes Cloudbeds introduction where suitable.</span><span class="dur">2–4 weeks · Remote</span></td><td class="r"><span class="intro">from €900</span></td><td class="r"><span class="std">from €1,500</span></td></tr>
-   <tr><td><span class="t">Operations Improvement Programme</span><span class="d">Front office, housekeeping and guest service processes: roles, routines, checklists and simple KPIs, developed together with your team.</span><span class="dur">4–6 weeks · Remote workshops</span></td><td class="r"><span class="intro">from €1,600</span></td><td class="r"><span class="std">from €2,600</span></td></tr>
-   <tr><td><span class="t">Concept &amp; Design Direction</span><span class="d">Positioning, guest profile, atmosphere, materials and colour direction, and key guest touchpoints — a concept book your architect, designer and team can work from.</span><span class="dur">4–8 weeks · Depends on scope</span></td><td class="r"><span class="intro">from €2,400</span></td><td class="r"><span class="std">from €3,900</span></td></tr>
-   <tr><td><span class="t">Monthly Advisory</span><span class="d">Ongoing support: monthly strategy call, priority list, review of results and on-demand questions by email. Minimum 3 months.</span><span class="dur">Monthly retainer</span></td><td class="r"><span class="intro">€450<span style="font-size:8pt;font-weight:500"> /month</span></span></td><td class="r"><span class="std">€750 /month</span></td></tr>
-   <tr><td><span class="t">Additional advisory day</span><span class="d">For work outside an agreed scope.</span></td><td class="r"><span class="intro">€350</span></td><td class="r"><span class="std">€550</span></td></tr>
+   <tr><td><span class="t">Technology &amp; PMS Advisory</span><span class="d">Independent guidance to help you evaluate and improve your hotel's technology setup.</span>
+    <ul class="inc "><li>PMS and channel manager assessment</li><li>Booking engine and payment workflow review</li><li>Software selection recommendations</li><li>Migration planning</li><li>Team onboarding guide</li><li>Cloudbeds introduction where suitable</li></ul>
+    <span class="dur">2–4 weeks · Remote · Scope-based</span></td>
+    <td class="r ci"><span class="intro">From €900</span></td><td class="r"><span class="std">From €1,500</span></td></tr>
+   <tr><td><span class="t">Operations Improvement Programme</span><span class="d">Practical improvements to everyday hotel operations, developed together with your team.</span>
+    <ul class="inc"><li>Front office and housekeeping workflow review</li><li>Roles and responsibilities</li><li>Operational routines and checklists</li><li>Service process improvements</li><li>Simple performance indicators (KPIs)</li></ul>
+    <span class="dur">4–6 weeks · Remote workshops · Scope-based</span></td>
+    <td class="r ci"><span class="intro">From €1,600</span></td><td class="r"><span class="std">From €2,600</span></td></tr>
+   <tr><td><span class="t">Concept &amp; Design Direction</span><span class="d">Creative concept development for hospitality businesses looking to establish or refine their identity and guest experience.</span>
+    <ul class="inc"><li>Concept and positioning direction</li><li>Guest profile definition</li><li>Atmosphere and visual direction</li><li>Materials and colour references</li><li>Key guest touchpoints</li><li>Concept presentation for your architect, designer and team</li></ul>
+    <span class="dur">4–8 weeks · Scope-based</span>
+    <span class="clar">This service provides creative concept and visual direction, not architectural or technical interior design services.</span></td>
+    <td class="r ci"><span class="intro">From €2,000</span></td><td class="r"><span class="std">From €3,500</span></td></tr>
+   <tr><td><span class="t">Monthly Advisory</span><span class="d">Ongoing support to help your hospitality business stay focused on its priorities.</span>
+    <ul class="inc"><li>Monthly strategy and progress call</li><li>Priority action list</li><li>Review of agreed results</li><li>Email support for ongoing questions</li></ul>
+    <span class="dur">Introductory plan: up to 4 hours per month · Standard plan: up to 8 hours per month · Minimum commitment: 3 months</span></td>
+    <td class="r ci"><span class="intro">€450<small>/month</small></span></td><td class="r"><span class="std">€750/month</span></td></tr>
+   <tr><td><span class="t">Additional Advisory Day</span><span class="d">An additional consulting day for work outside an agreed project scope.</span>
+    <span class="dur">Up to 6 hours · Additional work and travel are quoted separately</span></td>
+    <td class="r ci"><span class="intro">€350</span></td><td class="r"><span class="std">€550</span></td></tr>
   </tbody>
  </table>
- <p class="note">All prices in EUR, excluding VAT where applicable. Introductory rates apply to projects confirmed by <b>31 March 2027</b>. Final price is confirmed in a written proposal after an introductory call.</p>
+ <p class="note">All prices are in EUR and exclude VAT where applicable. Introductory rates apply to projects confirmed by <b>31 March 2027</b>. Final pricing is confirmed in a written proposal following an introductory call.</p>
  <div class="offer">
-  <div class="box" style="grid-column:1/-1"><h3>Free introductory call</h3><p>A 30-minute online conversation to understand your property and goals — no obligation. You then receive a short written proposal with scope, timeline and fixed price.</p></div>
+  <div class="box" style="grid-column:1/-1"><h3>Free introductory call</h3><p>A 30-minute online conversation to understand your property, challenges and goals. Following the call, you receive a short written proposal outlining the scope, timeline and fixed price.</p></div>
  </div>
 </div>
 <div class="foot"><span>TAOVEL Creative Hospitality Advisory</span><span>02</span></div></section>
@@ -125,12 +203,12 @@ td .dur{font-size:7.4pt;color:var(--olive);letter-spacing:.06em;text-transform:u
  <div class="eyebrow">Working together</div>
  <h2>Terms &amp; next steps.</h2>
  <div class="terms">
-  <div class="term"><b>Scope &amp; price</b><span>Each project starts with a written proposal: deliverables, timeline and a fixed price. Extra work is agreed in writing before it starts.</span></div>
-  <div class="term"><b>Payment</b><span>50% on confirmation, 50% on delivery. Monthly Advisory is invoiced at the start of each month. Payment due within 14 days.</span></div>
-  <div class="term"><b>Service provider &amp; invoicing</b><span>Services are provided by Tuncer A. Oguz, independent consultant, trading under the brand name TAOVEL Creative Hospitality Advisory. Invoicing and payments are handled through Ruul (ruul.io), which issues the commercial invoice.</span></div>
-  <div class="term"><b>Delivery</b><span>Remote-first: online workshops, shared documents and access to your systems. On-site visits can be arranged separately; travel costs are agreed in advance.</span></div>
-  <div class="term"><b>Confidentiality</b><span>All information about your property, guests, team and figures is treated as strictly confidential and used only for your project.</span></div>
-  <div class="term"><b>Validity</b><span>Rates shown in this edition. Introductory rates apply to projects confirmed by 31 March 2027. Each project is confirmed with its own written proposal.</span></div>
+  <div class="term"><b>Scope &amp; Price</b><span>Each project starts with a written proposal outlining deliverables, timeline and a fixed price. Any additional work is agreed in writing before it starts.</span></div>
+  <div class="term"><b>Payment</b><span>50% on confirmation and 50% on delivery. Monthly Advisory is invoiced at the start of each month. Payment is due within 14 days.</span></div>
+  <div class="term"><b>Delivery</b><span>Remote-first: online workshops, shared documents and access to agreed systems. On-site visits can be arranged separately; travel costs are agreed in advance.</span></div>
+  <div class="term"><b>Service Provider &amp; Invoicing</b><span>Services are provided by Tuncer A. Oguz, independent consultant, trading under the brand name TAOVEL Creative Hospitality Advisory.</span></div>
+  <div class="term"><b>Confidentiality</b><span>All information about your property, guests, team and business figures is treated as confidential and used only for the agreed project.</span></div>
+  <div class="term"><b>Validity</b><span>Introductory rates apply to projects confirmed by 31 March 2027. Each project is confirmed with its own written proposal.</span></div>
  </div>
  <div class="cb"><img src="cloudbeds-logo.svg" alt="Cloudbeds"><p>TAOVEL is a <b>Cloudbeds Ambassador</b> and may receive a commission when a hotel subscribes through its referral. Technology recommendations are always based on what fits your hotel. Cloudbeds features and pricing are as published by Cloudbeds.</p></div>
  
