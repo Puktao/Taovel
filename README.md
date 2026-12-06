@@ -1,6 +1,6 @@
-# TAOVEL — Hospitality Advisory
+# TAOVEL — Creative Hospitality Advisory
 
-Static, single-page website for TAOVEL Hospitality Advisory (Greece).
+Static, single-page website for TAOVEL Creative Hospitality Advisory (Greece).
 
 Live: https://taoveladvisory.com (custom domain via GitHub Pages; DNS at Cloudflare, records set to "DNS only").
 
