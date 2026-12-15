@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>TAOVEL — Offer Letter</title>
+<style>
+@page{size:A4;margin:0}
+:root{--paper:#fbf7f0;--sand:#efe6d9;--olive:#5d5b36;--ink:#242321;--muted:#66645e;--line:rgba(65,59,45,.22)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:Inter,'Segoe UI',Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;background:var(--paper);page-break-after:always;padding:16mm 18mm 0}
+.page:last-child{page-break-after:auto}
+.brand{font-size:18pt;letter-spacing:.19em;line-height:1;display:inline-block;padding-left:.19em}
+.brand small{display:block;font-size:5pt;letter-spacing:.075em;margin-top:5px;text-align:center;white-space:nowrap}
+.head{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--olive);padding-bottom:5mm}
+.head .ct{text-align:right;font-size:7.4pt;line-height:1.7;color:var(--muted)}
+.ph{color:var(--olive);font-weight:600}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:6mm}
+.meta p{font-size:8.6pt;line-height:1.6}
+.meta b{display:block;font-size:6.6pt;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:2px}
+h1{font-weight:400;font-size:20pt;letter-spacing:-.03em;line-height:1.15;margin:7mm 0 4mm}
+h2{font-size:7pt;letter-spacing:.2em;text-transform:uppercase;font-weight:650;color:var(--ink);display:flex;align-items:center;gap:9px;margin:6mm 0 3mm}
+h2:before{content:"";width:20px;height:1px;background:var(--olive)}
+p{font-size:8.9pt;line-height:1.6;color:#45433d}
+p+p{margin-top:2.5mm}
+.offer{display:grid;grid-template-columns:1fr 44mm;gap:6mm;background:var(--sand);border:1px solid rgba(93,91,54,.28);border-radius:10px;padding:5mm 6mm;margin-top:5mm}
+.offer .t{font-size:12pt;font-weight:650;letter-spacing:-.01em;margin-bottom:2px}
+.offer .d{font-size:8.2pt;line-height:1.5;color:#45433d;margin-bottom:2mm}
+.inc{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:5mm}
+.inc li{position:relative;padding-left:9px;font-size:7.8pt;line-height:1.55;color:#3e3c37}
+.inc li:before{content:"";position:absolute;left:0;top:.65em;width:4px;height:1px;background:var(--olive)}
+.pr{border-left:1px solid rgba(93,91,54,.3);padding-left:5mm;display:flex;flex-direction:column;justify-content:center;gap:3mm}
+.pr b{display:block;font-size:6.3pt;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.pr .big{font-size:20pt;font-weight:650;letter-spacing:-.02em}
+.pr span{font-size:8pt;line-height:1.4}
+table{width:100%;border-collapse:collapse}
+th{font-size:6.6pt;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;text-align:left;padding:0 0 5px;border-bottom:1px solid var(--olive)}
+td{vertical-align:top;padding:5px 0;border-bottom:1px solid var(--line);font-size:8.2pt;line-height:1.45}
+td b{font-weight:650}
+.r{text-align:right;white-space:nowrap}
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:3.5mm 8mm}
+.term{border-top:1px solid var(--olive);padding-top:5px}
+.term b{font-size:8.4pt;display:block;margin-bottom:2px}
+.term span{font-size:7.8pt;color:var(--muted);line-height:1.5;display:block}
+.note{font-size:7.5pt;color:var(--muted);line-height:1.5;margin-top:3mm}
+.sig{margin-top:7mm}
+.sig .name{font-size:9pt;font-weight:650;margin-top:9mm}
+.sig .role{font-size:7.6pt;color:var(--muted)}
+.foot{position:absolute;left:18mm;right:18mm;bottom:10mm;display:flex;justify-content:space-between;font-size:6.8pt;letter-spacing:.12em;text-transform:uppercase;color:#8a867c;border-top:1px solid var(--line);padding-top:6px}
+.box{border:1px solid var(--line);border-radius:10px;padding:5mm 6mm;margin-top:4mm;background:#fdfaf5}
+.chk{list-style:none}
+.chk li{display:flex;justify-content:space-between;gap:6mm;font-size:8.6pt;line-height:1.5;padding:2.6mm 0;border-bottom:1px solid var(--line)}
+.chk li:last-child{border-bottom:none}
+.chk li.tick > span:first-child:before{content:"";display:inline-block;width:9px;height:9px;border:1px solid #6d6a60;border-radius:2px;margin-right:9px;vertical-align:-1px}
+.lines{display:grid;grid-template-columns:1fr 1fr;gap:8mm 12mm;margin-top:6mm}
+.lines div{border-top:1px solid #9a968c;padding-top:5px;font-size:6.8pt;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);height:14mm}
+</style></head><body>
+
+<!-- PAGE 1: LETTER -->
+<section class="page">
+ <div class="head">
+  <div class="brand">TAOVEL<small>CREATIVE HOSPITALITY ADVISORY</small></div>
+  <div class="ct">info@taoveladvisory.com<br>taoveladvisory.com<br>+90 (533) 341-3487 · +30 (697) 410-2247</div>
+ </div>
+
+ <div class="meta">
+  <div><b>To</b><p><span class="ph">[Contact name]</span>, <span class="ph">[Title]</span><br><span class="ph">[Hotel legal name]</span><br><span class="ph">[Address, City, Country]</span></p></div>
+  <div><b>Offer</b><p>Reference: <span class="ph">[TAOVEL-OF-YYYY-NN]</span><br>Date: <span class="ph">[DD Month YYYY]</span><br>Valid until: <span class="ph">[date + 30 days]</span></p></div>
+ </div>
+
+ <h1>Offer: Hotel Health Check for <span class="ph">[Hotel name]</span></h1>
+
+ <p>Dear <span class="ph">[Contact name]</span>,</p>
+ <p>Thank you for our conversation on <span class="ph">[date]</span>. You mentioned <span class="ph">[one or two challenges the hotel named, e.g. dependence on booking platforms, time spent on manual updates]</span>. As a first step, I propose a Hotel Health Check: a fixed-price review that gives you clear, ranked priorities within about two weeks.</p>
+
+ <div class="offer">
+  <div>
+   <div class="t">Hotel Health Check</div>
+   <div class="d">A practical, remote review of your guest journey, online presence, guest reviews, key operational processes and current systems.</div>
+   <ul class="inc">
+    <li>Intake call (60 minutes)</li>
+    <li>Online presence and guest feedback</li>
+    <li>Key operational processes</li>
+    <li>Current technology and systems</li>
+    <li>Written report with 10 priorities</li>
+    <li>Review call (60 minutes)</li>
+   </ul>
+  </div>
+  <div class="pr">
+   <div><b>Fixed price</b><div class="big">€450</div><span>excl. VAT where applicable</span></div>
+   <div><b>Timeline</b><span>About 2 weeks<br>Remote · up to 10 hours</span></div>
+   <div><b>Proposed start</b><span class="ph">[DD Month YYYY]</span></div>
+  </div>
+ </div>
+
+ <h2>Payment and terms</h2>
+ <div class="terms">
+  <div class="term"><b>Payment</b><span>50% on signing and 50% on delivery of the report. Invoices are payable within 14 days.</span></div>
+  <div class="term"><b>Contract</b><span>On acceptance you receive the TAOVEL Master Services Agreement and Schedule A for signature. Work starts once both are signed.</span></div>
+  <div class="term"><b>Your input</b><span>An intake call, website and booking-channel links, a list of current systems and a short questionnaire, within 3 days of signing.</span></div>
+  <div class="term"><b>Data</b><span>No guest or staff personal data is needed. Systems are reviewed by screen sharing; please remove names from any files you send.</span></div>
+ </div>
+
+ <p class="note">This offer covers advisory services only. It does not include implementation, on-site visits, or architectural, technical, legal or tax advice. TAOVEL does not guarantee specific results such as occupancy, revenue or booking share.</p>
+
+ <div class="sig">
+  <p>I look forward to working with you.</p>
+  <p>Kind regards,</p>
+  <div class="name">Tuncer A. Oguz</div>
+  <div class="role">Independent consultant · TAOVEL Creative Hospitality Advisory</div>
+ </div>
+
+ <div class="foot"><span>TAOVEL Creative Hospitality Advisory</span><span>Offer letter · 1 / 2</span></div>
+</section>
+
+<!-- PAGE 2: OPTIONS + ACCEPTANCE -->
+<section class="page">
+ <div class="head">
+  <div class="brand">TAOVEL<small>CREATIVE HOSPITALITY ADVISORY</small></div>
+  <div class="ct">Reference: <span class="ph">[TAOVEL-OF-YYYY-NN]</span><br><span class="ph">[Hotel name]</span></div>
+ </div>
+
+ <h2>Possible next steps after the Health Check</h2>
+ <p>These are not part of this offer. If the report shows a need, each is confirmed with its own written proposal and Schedule.</p>
+ <table style="margin-top:3mm">
+  <tr><th style="width:36%">Service</th><th>What it covers</th><th class="r">Price</th></tr>
+  <tr><td><b>Operations Improvement Programme</b></td><td>Workflows, routines, checklists and KPIs · 4–6 weeks</td><td class="r">from €1,600</td></tr>
+  <tr><td><b>Concept &amp; Design Direction</b></td><td>Positioning, guest profile and visual direction · 4–8 weeks</td><td class="r">from €2,000</td></tr>
+  <tr><td><b>Monthly Advisory</b></td><td>Up to 4 hours a month · minimum 3 months</td><td class="r">€450 / month</td></tr>
+  <tr><td><b>Additional Advisory Day</b></td><td>Up to 6 hours outside an agreed scope</td><td class="r">€350</td></tr>
+  <tr><td><b>Cloudbeds Introduction</b></td><td>General information and a referral to Cloudbeds for a demo</td><td class="r">Free</td></tr>
+ </table>
+ <p class="note">All prices in EUR, excluding VAT where applicable. TAOVEL is a Cloudbeds Ambassador and may receive a referral commission from Cloudbeds if a hotel subscribes through its referral; the hotel pays nothing extra. Setup and migration are handled by Cloudbeds.</p>
+
+ <h2>Acceptance</h2>
+ <p>To accept this offer, please tick the service, sign below and return a copy by email to info@taoveladvisory.com before <span class="ph">[valid-until date]</span>. The Master Services Agreement and Schedule A will follow for signature.</p>
+
+ <div class="box">
+  <ul class="chk">
+   <li class="tick"><span>Hotel Health Check, as described on page 1</span><span><b>€450</b></span></li>
+   <li><span>Preferred start date: <span class="ph">[DD Month YYYY]</span></span><span></span></li>
+   <li><span>Invoices addressed to: <span class="ph">[legal name, address, VAT number]</span></span><span></span></li>
+  </ul>
+ </div>
+
+ <div class="lines">
+  <div>Name and title (hotel)</div>
+  <div>Signature</div>
+  <div>Date</div>
+  <div>Company stamp (optional)</div>
+ </div>
+
+ <p class="note" style="margin-top:6mm">This letter is an offer, not the contract. The engagement is governed by the TAOVEL Master Services Agreement and Schedule A once both parties have signed them.</p>
+
+ <div class="foot"><span>TAOVEL Creative Hospitality Advisory</span><span>Offer letter · 2 / 2</span></div>
+</section>
+</body></html>
